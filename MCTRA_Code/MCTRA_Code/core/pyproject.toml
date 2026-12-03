@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mctra"
+version = "0.1.0"
+description = "Multidimensional conditional reliability assessment and incremental triple correction"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["openai>=1.0", "torch>=2.0", "transformers>=4.40", "sentencepiece>=0.1.99"]
+
+[project.scripts]
+mctra = "mctra.cli:main"
+mctra-evaluate = "mctra.metrics:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

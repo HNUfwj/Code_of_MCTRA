@@ -1,0 +1,27 @@
+project_root: /root/autodl-tmp
+results_root: /root/autodl-tmp/results
+primary_round: R1
+datasets:
+  JMERE:
+    dataset: jmere
+    data_dir: datasets/JMERE
+    n_test: 460
+    rounds: {R1: JMERE_R1, R2: JMERE_R2, R3: JMERE_R3}
+  MNRE:
+    dataset: mnre
+    data_dir: datasets/MNRE
+    n_test: 1614
+    rounds: {R1: MNRE_R1, R2: MNRE_R2, R3: MNRE_R3}
+  MRE-MI:
+    dataset: mre-mi
+    data_dir: datasets/MRE-MI-dataset
+    n_test: 4500
+    rounds: {R1: MRE-MI_R1, R2: MRE-MI_R2, R3: MRE-MI_R3}
+thresholds:
+  ev_soft: 0.8
+  ev_severe: 0.5
+  rv_feedback: 0.9
+  es_low: 0.8
+  es_severe: 0.6
+  cc_low: 0.5
+  cf_abnormal: 1.0
